@@ -1,0 +1,25 @@
+# Credenciais
+.env
+kaggle.json
+.kaggle/
+
+# Dados baixados do Kaggle (não versionar arquivos brutos)
+data/
+*.csv
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDEs e sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
